@@ -12,17 +12,17 @@
   },
   "dependencies": {
     "alpinejs": "^3.15.12",
-    "axios": "^1.16.1",
+    "axios": "^1.21.1",
     "highlight.js": "^11.0.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
     "@fortawesome/fontawesome-free": "^7.0.0",
-    "@tailwindcss/vite": "^4.3.0",
-    "eslint": "^10.6.0",
-    "globals": "^17.7.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
     "tailwindcss": "^4.1.5",
-    "vite": "^8.0.16",
+    "vite": "^8.4.0",
     "vitepress": "^2.0.0-alpha.20",
     "vitepress-plugin-tabs": "^0.9.1"
   },

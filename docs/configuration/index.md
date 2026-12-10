@@ -39,19 +39,26 @@ configuration options.
 
 ## Hiding Files
 
+> [!WARNING]
+> Hiding files is not access control. Hidden files and folders are only omitted
+> from listings and can still be accessed directly. Do not rely on hiding files
+> to protect sensitive data.
+
 By default Directory Lister will look for a `.hidden` file in the app root
 directory (the same place as `index.php`). If found, each line of this file will
 be used as a [file matching pattern](./file-matching-patterns.md) and every
 matched file/folder will be hidden from the directory listing.
 
 Each line of the `.hidden` file should contain a single file or path pattern
-with no end-of-line delimiter. A pattern matching a folder path will cause all
-files and folders within that folder to be hidden as well as the folder itself.
+with no end-of-line delimiter. A pattern matching a folder hides only the folder
+entry. The files and folders within it remain visible. To hide a folder and its
+contents, you must also include a recursive pattern (e.g. `foo/bar` and
+`foo/bar/**`).
 
-> [!INFO]
-> The `.hidden` file does not exist by default and must be created to be used.
+> [!TIP]
+> The `.hidden` file does not exist by default and must be created manually.
 
-### Custom JavaScript and CSS
+## Custom JavaScript and CSS
 
 Directory Lister allows for including arbitrary CSS and JavaScript into your
 Directory Listing through a `.customizations.html` file. This is particularly
